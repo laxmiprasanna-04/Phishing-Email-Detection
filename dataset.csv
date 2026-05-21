@@ -1,0 +1,7 @@
+text,label
+"Your account is locked click http://fake.com",phishing
+"Meeting scheduled tomorrow at office",safe
+"Verify your bank account urgently http://login-secure.com",phishing
+"Project submitted successfully",safe
+"Claim your prize now http://offer.com",phishing
+"Doctor appointment confirmed",safe
